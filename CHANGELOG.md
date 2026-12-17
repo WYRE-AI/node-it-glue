@@ -22,6 +22,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Bump vite to 8.4.3 (via lockfile refresh) to fix CVE-2026-140097 / GHSA-p4f5-76q4-ffq7 in the dev server (WYREAI-2194).
 - One moderate advisory remains in `brace-expansion`, bundled inside the `npm` package (a transitive dependency of `semantic-release`). It is not reachable at runtime and cannot be resolved without a forced, potentially breaking `semantic-release` change.
 
+## [1.2.4](https://github.com/WYRE-AI/node-it-glue/compare/v1.2.3...v1.2.4) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump vite to a patched version (CVE-2026-140097) ([#109](https://github.com/WYRE-AI/node-it-glue/issues/109)) ([8d77bc0](https://github.com/WYRE-AI/node-it-glue/commit/8d77bc0862ec83d79068cd824e7d71d2c819e282))
+
+
 ## [1.2.3](https://github.com/WYRE-AI/node-it-glue/compare/v1.2.2...v1.2.3) (2026-11-04)
 
 
