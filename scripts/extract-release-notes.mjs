@@ -48,7 +48,7 @@ try {
 // the loop and gets silently swallowed into the preceding section, same
 // failure shape as the missing-'#'-level bug above.
 const lines = changelog.split('\n');
-const headingRe = /^#{1,2} \[?([^\]\s(]+)\]?/;
+const headingRe = /^#{1,2} \[?(\d+(?:\.\d+){0,3}(?:[-+][^\s(]+)?)(?:\][^\s(]*)?/;
 let start = -1;
 let end = lines.length;
 
